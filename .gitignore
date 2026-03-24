@@ -1,0 +1,16 @@
+.venv/
+frontend/node_modules/
+pycache/
+*.pyc
+*.pyo
+datasets/
+data_sentence_clean/
+backend/checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
